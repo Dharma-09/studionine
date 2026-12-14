@@ -61,6 +61,10 @@ More are on the way.
 
 <img src="assets/shots/cubby.png" alt="Cubby Clean Up" width="820">
 
+**Hush:** a quiet menu bar, with focus, profiles and hot keys.
+
+<img src="assets/shots/hush-settings.png" alt="Hush settings" width="820">
+
 **Panes:** gaps, snapping and the palette.
 
 <img src="assets/shots/panes-settings.png" alt="Panes settings" width="820">
