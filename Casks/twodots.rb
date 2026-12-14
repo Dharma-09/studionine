@@ -2,14 +2,14 @@ cask "twodots" do
   version "0.1.2"
   sha256 "2a6692f7575a5e0f281f58a2f3cbbf441530e3ab997433250935dc386f2aa182"
 
-  url "https://github.com/Dharma-09/homebrew-studionine/releases/download/twodots-v#{version}/TwoDots-#{version}.dmg"
+  url "https://github.com/Dharma-09/studionine/releases/download/twodots-v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
   desc "Notch app for music, calendar, tasks, timers, notifications and files"
   homepage "https://studionine.pages.dev/app.html?id=notch"
 
   # Each version's installer is a release of this tap, tagged twodots-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/homebrew-studionine"
+    url "https://github.com/Dharma-09/studionine"
     regex(/^twodots-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

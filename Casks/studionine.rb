@@ -2,14 +2,14 @@ cask "studionine" do
   version "1.0.2"
   sha256 "aa2f448c7788d4ae31b2837811f3314aa7a8246ff29f0b6e9051310178105bad"
 
-  url "https://github.com/Dharma-09/homebrew-studionine/releases/download/studionine-v#{version}/StudioNine-#{version}.dmg"
+  url "https://github.com/Dharma-09/studionine/releases/download/studionine-v#{version}/StudioNine-#{version}.dmg"
   name "studio nine"
   desc "Launcher for the studio nine Mac apps: install, update and unlock them in one place"
   homepage "https://studionine.pages.dev/"
 
   # Each version's installer is a release of this tap, tagged studionine-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/homebrew-studionine"
+    url "https://github.com/Dharma-09/studionine"
     regex(/^studionine-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

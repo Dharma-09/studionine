@@ -21,7 +21,7 @@
 ## Install with Homebrew
 
 ```sh
-brew tap dharma-09/studionine
+brew tap dharma-09/studionine https://github.com/Dharma-09/studionine
 brew trust dharma-09/studionine     # newer Homebrew asks you to trust a tap once
 brew install --cask studionine      # the launcher: installs, updates and unlocks every app
 ```

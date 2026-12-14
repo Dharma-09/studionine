@@ -2,14 +2,14 @@ cask "hush" do
   version "0.1.1"
   sha256 "a24694184d6caf6287be20bd717dc32876386836a388b4bee7280f9f007e7177"
 
-  url "https://github.com/Dharma-09/homebrew-studionine/releases/download/hush-v#{version}/Hush-#{version}.dmg"
+  url "https://github.com/Dharma-09/studionine/releases/download/hush-v#{version}/Hush-#{version}.dmg"
   name "Hush"
   desc "Quiet the menu bar: hide the icons you don't need and bring them back with a click"
   homepage "https://studionine.pages.dev/app.html?id=hush"
 
   # Each version's installer is a release of this tap, tagged hush-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/homebrew-studionine"
+    url "https://github.com/Dharma-09/studionine"
     regex(/^hush-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end
