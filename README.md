@@ -47,6 +47,28 @@ Update everything with `brew upgrade --cask`.
 
 More are on the way.
 
+## Screenshots
+
+**The launcher:** every app, installed and updated in one place.
+
+<img src="assets/shots/launcher.png" alt="The studio nine launcher" width="820">
+
+**TwoDots:** the bar round the MacBook notch.
+
+<img src="assets/shots/twodots-notch.png" alt="TwoDots in the notch" width="520">
+
+**Cubby:** what fills your disk, and what is safe to remove.
+
+<img src="assets/shots/cubby.png" alt="Cubby Clean Up" width="820">
+
+**Panes:** gaps, snapping and the palette.
+
+<img src="assets/shots/panes-settings.png" alt="Panes settings" width="820">
+
+**Magic Cursor:** the bar, shortcuts and smart tools.
+
+<img src="assets/shots/magic-cursor-settings.png" alt="Magic Cursor settings" width="820">
+
 ## Pricing
 
 - **Free for one day.** Every app works fully on its first day.
