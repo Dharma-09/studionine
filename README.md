@@ -1,0 +1,65 @@
+<p align="center">
+  <img src="assets/studionine.png" width="128" alt="studio nine">
+</p>
+
+<h1 align="center">studio nine</h1>
+
+<p align="center">
+  Small, focused Mac apps that do one thing well.<br>
+  Every app is free for a day. Then one licence key unlocks them: <b>$9.99 for all of them</b>, or $2.99 for one.<br>
+  No subscription.
+</p>
+
+<p align="center">
+  <a href="https://studionine.pages.dev">Website</a> ·
+  <a href="https://studionine.pages.dev/download.html">Download</a> ·
+  <a href="https://studionine.pages.dev/buy.html">Buy</a>
+</p>
+
+---
+
+## Install with Homebrew
+
+```sh
+brew tap dharma-09/studionine
+brew install --cask studionine      # the launcher: installs, updates and unlocks every app
+```
+
+Or install any app on its own:
+
+```sh
+brew install --cask panes magic-cursor hush cubby twodots
+```
+
+Update everything with `brew upgrade --cask`.
+
+## The apps
+
+| | App | What it does | Install |
+|---|---|---|---|
+| <img src="assets/studionine.png" width="40"> | **studio nine** | The launcher. Install, update and unlock every app in one place. Free. | `brew install --cask studionine` |
+| <img src="assets/notch.svg" width="40"> | **TwoDots** | Turns the MacBook notch into a home for music, your day, files and Claude Code. | `brew install --cask twodots` |
+| <img src="assets/panes.svg" width="40"> | **Panes** | Snap, tile and arrange your windows by dragging, with shortcuts or from templates. | `brew install --cask panes` |
+| <img src="assets/quickact.svg" width="40"> | **Magic Cursor** | Select any text and a small bar appears with actions that fit it, plus Claude to fix, rewrite or translate. | `brew install --cask magic-cursor` |
+| <img src="assets/hush.svg" width="40"> | **Hush** | Quiet your menu bar. Hide the icons you don't need and bring them back with a click or ⌃⌥H. | `brew install --cask hush` |
+| <img src="assets/cubby.svg" width="40"> | **Cubby** | See what fills your disk and get room back safely. Everything it removes goes to the Trash first. | `brew install --cask cubby` |
+
+More are on the way.
+
+## Pricing
+
+- **Free for one day.** Every app works fully on its first day.
+- **All apps, $9.99 once.** One licence key unlocks every app, now and later.
+- **One app, $2.99 once.** A key for that app alone.
+
+Pay on the [website](https://studionine.pages.dev/buy.html) or from the launcher's checkout. A key works on one Mac at a time: using it on another Mac moves it there.
+
+## First launch
+
+The apps are not notarised by Apple yet, so macOS may block one the first time you open it. Open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**. Or, in Terminal:
+
+```sh
+xattr -dr com.apple.quarantine "/Applications/Hush.app"   # use the app's name
+```
+
+Requires macOS 13 Ventura or later (TwoDots: macOS 12).
