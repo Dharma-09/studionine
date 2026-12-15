@@ -27,7 +27,7 @@ cask "panes" do
   ]
 
   caveats <<~EOS
-    Panes is free for one day, then US$2.99 once (or part of studio nine, US$9.99).
+    Panes is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     It needs Accessibility access: System Settings > Privacy & Security > Accessibility.
 
     Panes is not notarised by Apple yet, so macOS may block it the first time.

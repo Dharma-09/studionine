@@ -6,7 +6,7 @@
 
 <p align="center">
   Small, focused Mac apps that do one thing well.<br>
-  Every app is free for a day. Then one licence key unlocks them: <b>$9.99 for all of them</b>, or $2.99 for one.<br>
+  Every app is free for 7 days. Then one licence key unlocks them: <b>$9.99 for all of them</b>, or $2.99 for one.<br>
   No subscription.
 </p>
 
@@ -76,7 +76,7 @@ More are on the way.
 
 ## Pricing
 
-- **Free for one day.** Every app works fully on its first day.
+- **Free for 7 days.** Every app works fully for its first 7 days.
 - **All apps, $9.99 once.** One licence key unlocks every app, now and later.
 - **One app, $2.99 once.** A key for that app alone.
 
