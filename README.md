@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://studionine.pages.dev">Website</a> ·
-  <a href="https://studionine.pages.dev/download.html">Download</a> ·
-  <a href="https://studionine.pages.dev/buy.html">Buy</a>
+  <a href="https://getstudionine.com">Website</a> ·
+  <a href="https://getstudionine.com/download.html">Download</a> ·
+  <a href="https://getstudionine.com/buy.html">Buy</a>
 </p>
 
 ---
@@ -80,7 +80,7 @@ More are on the way.
 - **All apps, $9.99 once.** One licence key unlocks every app, now and later.
 - **One app, $2.99 once.** A key for that app alone.
 
-Pay on the [website](https://studionine.pages.dev/buy.html) or from the launcher's checkout. A key works on one Mac at a time: using it on another Mac moves it there.
+Pay on the [website](https://getstudionine.com/buy.html) or from the launcher's checkout. A key works on one Mac at a time: using it on another Mac moves it there.
 
 ## First launch
 
