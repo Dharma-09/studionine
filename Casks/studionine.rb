@@ -1,6 +1,6 @@
 cask "studionine" do
-  version "1.0.3"
-  sha256 "8c1dd4f67ffe921d07d214ed2cae0a12e99384e868f286a8c3e2eacb3672216b"
+  version "1.1.0"
+  sha256 "6ccf441a7acf34d5b5c5e9e573f1836f7eb9b4547898f31aa58f24d83690d078"
 
   url "https://github.com/Dharma-09/studionine/releases/download/studionine-v#{version}/StudioNine-#{version}.dmg"
   name "studio nine"
