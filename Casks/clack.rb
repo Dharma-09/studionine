@@ -1,6 +1,6 @@
 cask "clack" do
   version "1.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "dcf0dd9453f9ed6078b2a3242cb7bcf0839e877cec72a916ab357ba887b5f33b"
 
   url "https://github.com/Dharma-09/studionine/releases/download/clack-v#{version}/Clack-#{version}.dmg"
   name "Clack"
