@@ -27,7 +27,7 @@ cask "cubby" do
   ]
 
   caveats <<~EOS
-    Cubby is free for one day, then US$2.99 once (or part of studio nine, US$9.99).
+    Cubby is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
 
     Cubby is not notarised by Apple yet, so macOS may block it the first time.
     Open it once, then go to System Settings > Privacy & Security and click

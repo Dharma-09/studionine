@@ -27,7 +27,7 @@ cask "studionine" do
   ]
 
   caveats <<~EOS
-    The launcher is free. Every app is free for one day, then one licence key
+    The launcher is free. Every app is free for 7 days, then one licence key
     unlocks them: US$9.99 for all apps, or US$2.99 for one.
 
     studio nine is not notarised by Apple yet, so macOS may block it the first time.

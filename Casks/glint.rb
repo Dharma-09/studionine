@@ -1,6 +1,6 @@
 cask "glint" do
-  version "0.3.2"
-  sha256 "1c6407c277a951e0f1b7bfd3eca8021be2157cf7eda6a2aa82ad601f04a798e8"
+  version "0.4.0"
+  sha256 "cf50e55b28781f20c520239af314cbee6e5cd8985fd5395143dd671757110dc0"
 
   url "https://github.com/Dharma-09/studionine/releases/download/glint-v#{version}/Glint-#{version}.dmg"
   name "Glint"
@@ -27,7 +27,7 @@ cask "glint" do
   ]
 
   caveats <<~EOS
-    Glint is free for one day, then part of studio nine (US$9.99 for all apps).
+    Glint is free for 7 days, then part of studio nine (US$9.99 for all apps).
     It lives in the menu bar. Press ⌘⇧2 for the capture bar.
     macOS asks for Screen Recording permission the first time you capture.
 
