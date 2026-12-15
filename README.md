@@ -29,7 +29,7 @@ brew install --cask studionine      # the launcher: installs, updates and unlock
 Or install any app on its own:
 
 ```sh
-brew install --cask panes magic-cursor hush cubby twodots
+brew install --cask panes magic-cursor hush cubby glint twodots
 ```
 
 Update everything with `brew upgrade --cask`.
@@ -44,6 +44,7 @@ Update everything with `brew upgrade --cask`.
 | <img src="assets/quickact.svg" width="40"> | **Magic Cursor** | Select any text and a small bar appears with actions that fit it, plus Claude to fix, rewrite or translate. | `brew install --cask magic-cursor` |
 | <img src="assets/hush.svg" width="40"> | **Hush** | Quiet your menu bar. Hide the icons you don't need and bring them back with a click or ⌃⌥H. | `brew install --cask hush` |
 | <img src="assets/cubby.svg" width="40"> | **Cubby** | See what fills your disk and get room back safely. Everything it removes goes to the Trash first. | `brew install --cask cubby` |
+| <img src="assets/glint.svg" width="40"> | **Glint** | Every capture mode one shortcut away: area, window, scrolling, timer, text and video. | `brew install --cask glint` |
 
 More are on the way.
 
