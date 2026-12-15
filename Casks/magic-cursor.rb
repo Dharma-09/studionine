@@ -1,6 +1,6 @@
 cask "magic-cursor" do
   version "0.2.0"
-  sha256 "7e7036e4741c04b02c17305198f386dd6a1e292181ec08ce43ef690948ca8b80"
+  sha256 "9e851c52c6717c46e11e784649b2e139ba2f5c4c6af7e192d622146461d9f941"
 
   url "https://github.com/Dharma-09/studionine/releases/download/magic-cursor-v#{version}/MagicCursor-#{version}.dmg"
   name "Magic Cursor"
