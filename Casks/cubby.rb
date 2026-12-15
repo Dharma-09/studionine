@@ -5,7 +5,7 @@ cask "cubby" do
   url "https://github.com/Dharma-09/studionine/releases/download/cubby-v#{version}/Cubby-#{version}.dmg"
   name "Cubby"
   desc "See what fills your disk and get room back safely; removed files go to the Trash first"
-  homepage "https://studionine.pages.dev/app.html?id=cubby"
+  homepage "https://getstudionine.com/app.html?id=cubby"
 
   # Each version's installer is a release of this tap, tagged cubby-v<version>.
   livecheck do

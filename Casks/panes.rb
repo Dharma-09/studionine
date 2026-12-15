@@ -5,7 +5,7 @@ cask "panes" do
   url "https://github.com/Dharma-09/studionine/releases/download/panes-v#{version}/Panes-#{version}.dmg"
   name "Panes"
   desc "Snap, tile and arrange windows by dragging, with shortcuts or from templates"
-  homepage "https://studionine.pages.dev/app.html?id=panes"
+  homepage "https://getstudionine.com/app.html?id=panes"
 
   # Each version's installer is a release of this tap, tagged panes-v<version>.
   livecheck do

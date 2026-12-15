@@ -5,7 +5,7 @@ cask "glint" do
   url "https://github.com/Dharma-09/studionine/releases/download/glint-v#{version}/Glint-#{version}.dmg"
   name "Glint"
   desc "Screen capture: areas, windows, scrolling pages, timer, on-device OCR and recording"
-  homepage "https://studionine.pages.dev/app.html?id=glint"
+  homepage "https://getstudionine.com/app.html?id=glint"
 
   # Each version's installer is a release of this tap, tagged glint-v<version>.
   livecheck do

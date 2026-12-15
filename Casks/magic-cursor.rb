@@ -5,7 +5,7 @@ cask "magic-cursor" do
   url "https://github.com/Dharma-09/studionine/releases/download/magic-cursor-v#{version}/MagicCursor-#{version}.dmg"
   name "Magic Cursor"
   desc "Select any text and a small bar appears with actions that fit it"
-  homepage "https://studionine.pages.dev/app.html?id=quickact"
+  homepage "https://getstudionine.com/app.html?id=quickact"
 
   # Each version's installer is a release of this tap, tagged magic-cursor-v<version>.
   livecheck do

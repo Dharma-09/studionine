@@ -5,7 +5,7 @@ cask "hush" do
   url "https://github.com/Dharma-09/studionine/releases/download/hush-v#{version}/Hush-#{version}.dmg"
   name "Hush"
   desc "Quiet the menu bar: hide the icons you don't need and bring them back with a click"
-  homepage "https://studionine.pages.dev/app.html?id=hush"
+  homepage "https://getstudionine.com/app.html?id=hush"
 
   # Each version's installer is a release of this tap, tagged hush-v<version>.
   livecheck do
