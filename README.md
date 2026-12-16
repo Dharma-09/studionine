@@ -29,7 +29,7 @@ brew install --cask studionine      # the launcher: installs, updates and unlock
 Or install any app on its own:
 
 ```sh
-brew install --cask panes magic-cursor hush cubby glint twodots clack
+brew install --cask panes magic-cursor hush cubby glint twodots clack plume cooper cue
 ```
 
 Update everything with `brew upgrade --cask`.
@@ -46,6 +46,9 @@ Update everything with `brew upgrade --cask`.
 | <img src="assets/cubby.svg" width="40"> | **Cubby** | See what fills your disk and get room back safely. Everything it removes goes to the Trash first. | `brew install --cask cubby` |
 | <img src="assets/glint.svg" width="40"> | **Glint** | Every capture mode one shortcut away: area, window, scrolling, timer, text and video. | `brew install --cask glint` |
 | <img src="assets/keyclick.svg" width="40"> | **Clack** | Every key sounds like a mechanical keyboard, with no delay. Packs per app, quiet hours and typing stats. | `brew install --cask clack` |
+| <img src="assets/plume.svg" width="40"> | **Plume** | A calm calendar in your menu bar: type events in plain words, see your week, and get a short briefing each morning. | `brew install --cask plume` |
+| <img src="assets/cooper.svg" width="40"> | **Cooper** | A glass dock that replaces the Mac's own: groups that open as stacks, magnification, and every setting you want. | `brew install --cask cooper` |
+| <img src="assets/cue.svg" width="40"> | **Cue** | Press ⌥Space to open apps, find files, do sums, convert units and run commands, all from the keyboard. | `brew install --cask cue` |
 
 More are on the way.
 
