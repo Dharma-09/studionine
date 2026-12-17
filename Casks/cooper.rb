@@ -1,6 +1,6 @@
 cask "cooper" do
-  version "0.2.0"
-  sha256 "11c66b10662141918e81451060d0bd8d1e31218c7cdab8707e25e861c9befab0"
+  version "0.2.1"
+  sha256 "5a73f226a03c09f5ff924490b9b6d714090a0e9a798a887d8e2c9e221c725e4f"
 
   url "https://github.com/Dharma-09/studionine/releases/download/cooper-v#{version}/Cooper-#{version}.dmg"
   name "Cooper"
