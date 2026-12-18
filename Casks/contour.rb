@@ -1,6 +1,6 @@
 cask "contour" do
-  version "0.1.0"
-  sha256 "780e28d0cd2359e3aafec09b1476a9345c8d7a8a097e616b193f2fb70c9f3584"
+  version "0.1.1"
+  sha256 "8b588786b210a1db6cba4ed8c46878b6e983c892572ba37c1f94f377d1d238fe"
 
   url "https://github.com/Dharma-09/contour/releases/download/v#{version}/Contour-#{version}.dmg"
   name "Contour"
@@ -21,7 +21,8 @@ cask "contour" do
   zap trash: "~/Library/Preferences/com.studionine.contour.plist"
 
   caveats <<~EOS
-    Contour is free and open source.
+    Contour is free to use and open source.
+    More Mac apps from studio nine: https://getstudionine.com
     It needs Accessibility access: System Settings > Privacy & Security > Accessibility.
 
     Contour is not notarised by Apple yet, so macOS may block it the first time.
