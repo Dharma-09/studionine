@@ -1,6 +1,6 @@
 cask "echolock" do
-  version "0.2.0"
-  sha256 "a778b70f36816d29aa775f00e030aa66e97ecc518a1e5d84494518d653cbf5a9"
+  version "0.2.1"
+  sha256 "8ae56cacdb5342a0deeca69f993ef97ee5660c187e6e34867f4b93bf28606616"
 
   url "https://github.com/Dharma-09/studionine/releases/download/echolock-v#{version}/Echolock-#{version}.dmg"
   name "Echolock"
