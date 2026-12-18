@@ -32,7 +32,7 @@ Or install any app on its own:
 brew install --cask panes magic-cursor hush cubby glint twodots plume cooper cue
 ```
 
-Update everything with `brew upgrade --cask`.
+Update everything with `brew upgrade --cask`. Check that your Mac can run an app under [Requirements](#requirements).
 
 ## The apps
 
@@ -93,4 +93,16 @@ The apps are not notarised by Apple yet, so macOS may block one the first time y
 xattr -dr com.apple.quarantine "/Applications/Hush.app"   # use the app's name
 ```
 
-Requires macOS 13 Ventura or later (TwoDots: macOS 12).
+## Requirements
+
+- **macOS 13 Ventura or later.** Cooper and Cue need macOS 14 Sonoma or later.
+- **Apple silicon** for Panes, Magic Cursor, Hush, Cubby and Glint. The launcher, TwoDots, Plume, Cooper and Cue also run on Intel Macs.
+
+Homebrew checks both and tells you if an app won't run on your Mac.
+
+## Uninstall
+
+```sh
+brew uninstall --cask hush          # remove the app
+brew uninstall --cask --zap hush    # also remove its settings and caches
+```

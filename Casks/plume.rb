@@ -27,7 +27,7 @@ cask "plume" do
   ]
 
   caveats <<~EOS
-    Plume is free for 7 days, then part of studio nine (US$9.99 for all apps).
+    Plume is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     It lives in the menu bar. Click the calendar icon to see your week.
     macOS asks for Calendars access the first time you open it.
 
