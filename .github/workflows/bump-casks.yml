@@ -1,0 +1,41 @@
+name: Update casks
+
+# Keeps every cask on its app's newest GitHub release, so `brew upgrade`
+# offers new versions without a manual "Update X" commit.
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bump-casks
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Find new releases
+        id: bump
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/bump_casks.py | tee bump.log
+          updates=$(grep '^UPDATED' bump.log | cut -f2 | paste -sd ',' - | sed 's/,/, /g')
+          echo "updates=$updates" >> "$GITHUB_OUTPUT"
+      - name: Commit
+        if: steps.bump.outputs.updates != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Casks
+          git commit -m "Update ${{ steps.bump.outputs.updates }}"
+          git push origin HEAD:main
