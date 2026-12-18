@@ -29,7 +29,7 @@ cask "twodots" do
   ]
 
   caveats <<~EOS
-    TwoDots is free.
+    TwoDots is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     It lives in the notch at the top of the screen and has no Dock icon.
 
     TwoDots is not notarised by Apple yet, so macOS may block it without a word.

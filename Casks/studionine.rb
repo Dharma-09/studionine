@@ -4,7 +4,7 @@ cask "studionine" do
 
   url "https://github.com/Dharma-09/studionine/releases/download/studionine-v#{version}/StudioNine-#{version}.dmg"
   name "studio nine"
-  desc "Launcher that installs and updates the studio nine apps"
+  desc "Launcher that installs, updates and unlocks the studio nine apps"
   homepage "https://getstudionine.com/"
 
   # Each version's installer is a release of this tap, tagged studionine-v<version>.
@@ -27,7 +27,8 @@ cask "studionine" do
   ]
 
   caveats <<~EOS
-    studio nine and every app in it are free.
+    The launcher is free. Every app is free for 7 days, then one licence key
+    unlocks them: US$9.99 for all apps, or US$2.99 for one.
 
     studio nine is not notarised by Apple yet, so macOS may block it the first time.
     Open it once, then go to System Settings > Privacy & Security and click
