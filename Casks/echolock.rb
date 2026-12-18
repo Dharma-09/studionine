@@ -2,14 +2,16 @@ cask "echolock" do
   version "0.2.0"
   sha256 "a778b70f36816d29aa775f00e030aa66e97ecc518a1e5d84494518d653cbf5a9"
 
-  url "https://github.com/Dharma-09/echolock/releases/download/v#{version}/Echolock-#{version}.dmg"
+  url "https://github.com/Dharma-09/studionine/releases/download/echolock-v#{version}/Echolock-#{version}.dmg"
   name "Echolock"
   desc "Locks the screen when you walk away, using an inaudible tone and its echo"
-  homepage "https://github.com/Dharma-09/echolock"
+  homepage "https://getstudionine.com/app.html?id=echolock"
 
+  # Each version's installer is a release of this tap, tagged echolock-v<version>.
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/Dharma-09/studionine"
+    regex(/^echolock-v(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
   depends_on macos: :ventura

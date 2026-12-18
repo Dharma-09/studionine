@@ -1,15 +1,17 @@
 cask "fader" do
-  version "0.2.0"
-  sha256 "c69d1352566a29973136bfb10bf11aad780ae60588b705425a76219989c94075"
+  version "0.2.1"
+  sha256 "6cfd17ae154b6e89fccd4b344539c6dc09ee89d93afaf3f1e3c5c99f9aade8b8"
 
-  url "https://github.com/Dharma-09/fader/releases/download/v#{version}/Fader-#{version}.dmg"
+  url "https://github.com/Dharma-09/studionine/releases/download/fader-v#{version}/Fader-#{version}.dmg"
   name "Fader"
   desc "Per-app volume, mute and EQ, output switching and music controls"
-  homepage "https://github.com/Dharma-09/fader"
+  homepage "https://getstudionine.com/app.html?id=fader"
 
+  # Each version's installer is a release of this tap, tagged fader-v<version>.
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/Dharma-09/studionine"
+    regex(/^fader-v(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
   depends_on macos: :sonoma
