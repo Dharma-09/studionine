@@ -1,6 +1,6 @@
 cask "twodots" do
-  version "0.3.1"
-  sha256 "0e4c369a93593c91c0ff8700dbd6fbaec68592eea2c4fe2e6c76999883596732"
+  version "0.4.0"
+  sha256 "ab81e68719e39c5527ae508bb4f891967198f1624eae1e06ccaea10d9c21ce55"
 
   url "https://github.com/Dharma-09/studionine/releases/download/twodots-v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
@@ -14,7 +14,7 @@ cask "twodots" do
     strategy :github_releases
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "TwoDots.app"
 
