@@ -27,7 +27,7 @@ cask "cooper" do
   ]
 
   caveats <<~EOS
-    Cooper is free.
+    Cooper is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     Cooper hides the macOS Dock while it runs and puts it back when you quit.
     macOS asks for Accessibility permission, to minimize and restore windows.
 
