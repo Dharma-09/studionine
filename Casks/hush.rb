@@ -4,7 +4,7 @@ cask "hush" do
 
   url "https://github.com/Dharma-09/studionine/releases/download/hush-v#{version}/Hush-#{version}.dmg"
   name "Hush"
-  desc "Quiet the menu bar: hide the icons you don't need and bring them back with a click"
+  desc "Hide the menu bar icons you don't need and bring them back with a click"
   homepage "https://getstudionine.com/app.html?id=hush"
 
   # Each version's installer is a release of this tap, tagged hush-v<version>.
@@ -14,6 +14,7 @@ cask "hush" do
     strategy :github_releases
   end
 
+  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Hush.app"

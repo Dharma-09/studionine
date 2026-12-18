@@ -4,7 +4,7 @@ cask "studionine" do
 
   url "https://github.com/Dharma-09/studionine/releases/download/studionine-v#{version}/StudioNine-#{version}.dmg"
   name "studio nine"
-  desc "Launcher for the studio nine Mac apps: install, update and unlock them in one place"
+  desc "Launcher that installs, updates and unlocks the studio nine apps"
   homepage "https://getstudionine.com/"
 
   # Each version's installer is a release of this tap, tagged studionine-v<version>.

@@ -4,7 +4,7 @@ cask "cooper" do
 
   url "https://github.com/Dharma-09/studionine/releases/download/cooper-v#{version}/Cooper-#{version}.dmg"
   name "Cooper"
-  desc "Glass dock that replaces the macOS Dock, with groups, stacks and magnification"
+  desc "Glass dock replacement with groups, stacks and magnification"
   homepage "https://getstudionine.com/app.html?id=cooper"
 
   # Each version's installer is a release of this tap, tagged cooper-v<version>.
@@ -27,7 +27,7 @@ cask "cooper" do
   ]
 
   caveats <<~EOS
-    Cooper is free for 7 days, then part of studio nine (US$9.99 for all apps).
+    Cooper is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     Cooper hides the macOS Dock while it runs and puts it back when you quit.
     macOS asks for Accessibility permission, to minimize and restore windows.
 
