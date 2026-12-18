@@ -53,12 +53,13 @@ More are on the way.
 
 ## Free and open source
 
-Two small apps from studio nine, free for everyone and MIT licensed.
+Three small apps from studio nine, free for everyone and MIT licensed.
 
 | App | What it does | Install |
 |---|---|---|
 | **[Contour](https://github.com/Dharma-09/contour)** | Slide along the trackpad's edges for volume, brightness and keyboard light, double-tap corners, and give each app its own edges. | `brew install --cask contour` |
 | **[Echolock](https://github.com/Dharma-09/echolock)** | Locks your Mac when you walk away, by listening to the echo of a tone too high to hear. No camera, no Bluetooth. | `brew install --cask echolock` |
+| **[Fader](https://github.com/Dharma-09/fader)** | A volume knob for every app: volume 0–200%, mute and EQ per app, output switching, and Music and Spotify controls. Needs macOS 14.2. | `brew install --cask fader` |
 
 ## Screenshots
 
@@ -104,7 +105,7 @@ xattr -dr com.apple.quarantine "/Applications/Hush.app"   # use the app's name
 
 ## Requirements
 
-- **macOS 13 Ventura or later.** Cooper and Cue need macOS 14 Sonoma or later.
+- **macOS 13 Ventura or later.** Cooper and Cue need macOS 14 Sonoma or later, and Fader needs macOS 14.2.
 - **Apple silicon** for Panes, Magic Cursor, Hush, Cubby and Glint. The launcher, TwoDots, Plume, Cooper and Cue also run on Intel Macs.
 
 Homebrew checks both and tells you if an app won't run on your Mac.
