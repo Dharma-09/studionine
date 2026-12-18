@@ -6,14 +6,12 @@
 
 <p align="center">
   Small, focused Mac apps that do one thing well.<br>
-  Every app is free for 7 days. Then one licence key unlocks them: <b>$9.99 for all of them</b>, or $2.99 for one.<br>
-  No subscription.
+  <b>Every app is free.</b> No trial, no licence key, no subscription.
 </p>
 
 <p align="center">
   <a href="https://getstudionine.com">Website</a> ·
-  <a href="https://getstudionine.com/download.html">Download</a> ·
-  <a href="https://getstudionine.com/buy.html">Buy</a>
+  <a href="https://getstudionine.com/download.html">Download</a>
 </p>
 
 ---
@@ -23,7 +21,7 @@
 ```sh
 brew tap dharma-09/studionine https://github.com/Dharma-09/studionine
 brew trust dharma-09/studionine     # newer Homebrew asks you to trust a tap once
-brew install --cask studionine      # the launcher: installs, updates and unlocks every app
+brew install --cask studionine      # the launcher: installs and updates every app
 ```
 
 Or install any app on its own:
@@ -38,7 +36,7 @@ Update everything with `brew upgrade --cask`. Check that your Mac can run an app
 
 | | App | What it does | Install |
 |---|---|---|---|
-| <img src="assets/studionine.png" width="40"> | **studio nine** | The launcher. Install, update and unlock every app in one place. Free. | `brew install --cask studionine` |
+| <img src="assets/studionine.png" width="40"> | **studio nine** | The launcher. Install and update every app in one place. | `brew install --cask studionine` |
 | <img src="assets/notch.svg" width="40"> | **TwoDots** | Turns the MacBook notch into a home for music, your day, files and Claude Code. | `brew install --cask twodots` |
 | <img src="assets/panes.svg" width="40"> | **Panes** | Snap, tile and arrange your windows by dragging, with shortcuts or from templates. | `brew install --cask panes` |
 | <img src="assets/quickact.svg" width="40"> | **Magic Cursor** | Select any text and a small bar appears with actions that fit it, plus Claude to fix, rewrite or translate. | `brew install --cask magic-cursor` |
@@ -53,7 +51,7 @@ More are on the way.
 
 ## Free and open source
 
-Two small apps from studio nine, free for everyone and MIT licensed.
+Two more apps from studio nine, with their source code public under the MIT licence.
 
 | App | What it does | Install |
 |---|---|---|
@@ -88,11 +86,7 @@ Two small apps from studio nine, free for everyone and MIT licensed.
 
 ## Pricing
 
-- **Free for 7 days.** Every app works fully for its first 7 days.
-- **All apps, $9.99 once.** One licence key unlocks every app, now and later.
-- **One app, $2.99 once.** A key for that app alone.
-
-Pay on the [website](https://getstudionine.com/buy.html) or from the launcher's checkout. A key works on one Mac at a time: using it on another Mac moves it there.
+**Free.** Every studio nine app is free to use, with no trial, no licence key and no subscription.
 
 ## First launch
 
