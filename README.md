@@ -51,6 +51,15 @@ Update everything with `brew upgrade --cask`. Check that your Mac can run an app
 
 More are on the way.
 
+## Free and open source
+
+Two small apps from studio nine, free for everyone and MIT licensed.
+
+| App | What it does | Install |
+|---|---|---|
+| **[Contour](https://github.com/Dharma-09/contour)** | Slide along the trackpad's edges for volume, brightness and keyboard light, double-tap corners, and give each app its own edges. | `brew install --cask contour` |
+| **[Echolock](https://github.com/Dharma-09/echolock)** | Locks your Mac when you walk away, by listening to the echo of a tone too high to hear. No camera, no Bluetooth. | `brew install --cask echolock` |
+
 ## Screenshots
 
 **The launcher:** every app, installed and updated in one place.
