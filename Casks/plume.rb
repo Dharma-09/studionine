@@ -1,6 +1,6 @@
 cask "plume" do
-  version "0.6.1"
-  sha256 "baadcbf89d54a61fe897b82f347d2ecb0fbdf1a177e39b86986570b1dd3f85b2"
+  version "0.7.0"
+  sha256 "2032485e7454507461836c851b49027d9b302bb8d5c0b480c8f5bafd14a5eb4d"
 
   url "https://github.com/Dharma-09/studionine/releases/download/plume-v#{version}/Plume-#{version}.dmg"
   name "Plume"
