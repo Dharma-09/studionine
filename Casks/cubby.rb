@@ -1,6 +1,6 @@
 cask "cubby" do
-  version "0.5.4"
-  sha256 "8bae1aad01021f96aad73ba287d2b72406eb460cda868d5d73950e35896fd9aa"
+  version "0.5.5"
+  sha256 "f87cf0db5319b54bd851338cc8432a1dee679c85028b8d2fd0beb5a8919b97d3"
 
   url "https://github.com/Dharma-09/studionine/releases/download/cubby-v#{version}/Cubby-#{version}.dmg"
   name "Cubby"
