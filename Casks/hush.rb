@@ -1,6 +1,6 @@
 cask "hush" do
-  version "0.9.4"
-  sha256 "dcfdfebbc4437ab4dd101a23daebe12829f5e9a76fed56dfea969da046be383c"
+  version "0.9.5"
+  sha256 "af5ccd4fd6544a76ecc1d69650a86f9716785a011a85426ee1139cf295ab7276"
 
   url "https://github.com/Dharma-09/studionine/releases/download/hush-v#{version}/Hush-#{version}.dmg"
   name "Hush"
