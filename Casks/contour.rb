@@ -1,6 +1,6 @@
 cask "contour" do
-  version "0.2.3"
-  sha256 "cabc237e2d3e0f170926f3bb5acf32e9c3203bd7c4617c1b4f976dc69da82f6e"
+  version "0.2.4"
+  sha256 "33013f80b03bd73cf74ce8fe57f2edf10c9780c8ca8dd71d1cd889544c289288"
 
   url "https://github.com/Dharma-09/studionine/releases/download/contour-v#{version}/Contour-#{version}.dmg"
   name "Contour"
