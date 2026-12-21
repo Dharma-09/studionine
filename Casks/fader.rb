@@ -28,10 +28,5 @@ cask "fader" do
     Fader needs macOS 14.2 or later. The first time you change an app's volume,
     macOS asks for Screen & System Audio Recording; sound is processed on your
     Mac and never recorded or sent.
-
-    Fader is not notarised by Apple yet, so macOS may block it the first time.
-    Open it once, then go to System Settings > Privacy & Security and click
-    Open Anyway. Or, in Terminal:
-      xattr -dr com.apple.quarantine "/Applications/Fader.app"
   EOS
 end

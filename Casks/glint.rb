@@ -31,10 +31,5 @@ cask "glint" do
     Glint is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     It lives in the menu bar. Press ⌘⇧2 for the capture bar.
     macOS asks for Screen Recording permission the first time you capture.
-
-    Glint is not notarised by Apple yet, so macOS may block it the first time.
-    Open it once, then go to System Settings > Privacy & Security and click
-    Open Anyway. Or, in Terminal:
-      xattr -dr com.apple.quarantine "/Applications/Glint.app"
   EOS
 end
