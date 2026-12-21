@@ -27,10 +27,5 @@ cask "echolock" do
     More Mac apps from studio nine: https://getstudionine.com
     Open it and click Calibrate. macOS asks for Microphone access; sound is
     analysed on your Mac and never recorded or sent.
-
-    Echolock is not notarised by Apple yet, so macOS may block it the first time.
-    Open it once, then go to System Settings > Privacy & Security and click
-    Open Anyway. Or, in Terminal:
-      xattr -dr com.apple.quarantine "/Applications/Echolock.app"
   EOS
 end

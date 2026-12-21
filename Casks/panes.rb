@@ -30,10 +30,5 @@ cask "panes" do
   caveats <<~EOS
     Panes is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     It needs Accessibility access: System Settings > Privacy & Security > Accessibility.
-
-    Panes is not notarised by Apple yet, so macOS may block it the first time.
-    Open it once, then go to System Settings > Privacy & Security and click
-    Open Anyway. Or, in Terminal:
-      xattr -dr com.apple.quarantine "/Applications/Panes.app"
   EOS
 end

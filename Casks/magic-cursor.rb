@@ -30,10 +30,5 @@ cask "magic-cursor" do
   caveats <<~EOS
     Magic Cursor is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
     It needs Accessibility access: System Settings > Privacy & Security > Accessibility.
-
-    Magic Cursor is not notarised by Apple yet, so macOS may block it the first time.
-    Open it once, then go to System Settings > Privacy & Security and click
-    Open Anyway. Or, in Terminal:
-      xattr -dr com.apple.quarantine "/Applications/Magic Cursor.app"
   EOS
 end
