@@ -1,6 +1,6 @@
 cask "cue" do
-  version "0.3.5"
-  sha256 "cbafe21f8a432cb4c2123c32b755528edb7cb23702277ac781d4454180014609"
+  version "0.3.6"
+  sha256 "682d35780c7f591a415ca4ad4e98203f6063610f724885f97b810d8876e6d5a6"
 
   url "https://github.com/Dharma-09/studionine/releases/download/cue-v#{version}/Cue-#{version}.dmg"
   name "Cue"
