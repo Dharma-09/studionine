@@ -40,7 +40,7 @@ brew install --cask studionine      # the launcher: installs, updates and unlock
 <summary><b>Rather pick apps one by one?</b> Click for the one-line install of everything.</summary>
 
 ```sh
-brew install --cask twodots panes magic-cursor hush cubby glint plume cooper cue
+brew install --cask twodots panes magic-cursor hush cubby glint plume cooper foyer
 ```
 
 Keep them current with `brew upgrade --cask`. Homebrew quits an app before it upgrades it, so nothing is replaced while it runs.
@@ -116,11 +116,11 @@ A glass dock that replaces the Mac's own: groups that open as stacks, magnificat
 </details>
 
 <details>
-<summary>⌨️ <b>“I'd rather never touch the mouse.”</b> → <b>Cue</b></summary>
+<summary>📥 <b>“My Downloads folder is a mess.”</b> → <b>Foyer</b></summary>
 
-Press <kbd>⌥</kbd><kbd>Space</kbd> to open apps, find files, do sums, convert units and run commands.
+Files sort themselves as they land, plain words find any of them, and one click clears what you no longer need. Undo anything.
 
-`brew install --cask cue`
+`brew install --cask foyer`
 </details>
 
 ## 📦 The apps
@@ -136,7 +136,7 @@ Press <kbd>⌥</kbd><kbd>Space</kbd> to open apps, find files, do sums, convert 
 | <img src="assets/glint.svg" width="40"> | **Glint** | Every capture mode one shortcut away: area, window, scrolling, timer, text and video. | `brew install --cask glint` |
 | <img src="assets/plume.svg" width="40"> | **Plume** | Your calendar, notes and tasks in one calm app, with Plume AI that sets up meetings and puts Join in your menu bar. | `brew install --cask plume` |
 | <img src="assets/cooper.svg" width="40"> | **Cooper** | A glass dock that replaces the Mac's own: groups that open as stacks, magnification, and every setting you want. | `brew install --cask cooper` |
-| <img src="assets/cue.svg" width="40"> | **Cue** | Press ⌥Space to open apps, find files, do sums, convert units and run commands, all from the keyboard. | `brew install --cask cue` |
+| <img src="assets/foyer.svg" width="40"> | **Foyer** | Sorts your Downloads folder as files land, finds any file from plain words, and clears what you no longer need. Undo anything. | `brew install --cask foyer` |
 
 More are on the way.
 
@@ -232,8 +232,8 @@ xattr -dr com.apple.quarantine "/Applications/Hush.app"   # use the app's name
 <details>
 <summary><b>Will my Mac run it?</b></summary>
 
-- **macOS 13 Ventura or later.** Cooper and Cue need macOS 14 Sonoma or later, and Fader needs macOS 14.2.
-- **Apple silicon** for Panes, Magic Cursor, Hush, Cubby and Glint. The launcher, TwoDots, Plume, Cooper and Cue also run on Intel Macs.
+- **macOS 13 Ventura or later.** Cooper and Foyer need macOS 14 Sonoma or later, and Fader needs macOS 14.2.
+- **Apple silicon** for Panes, Magic Cursor, Hush, Cubby and Glint. The launcher, TwoDots, Plume, Cooper and Foyer also run on Intel Macs.
 
 Homebrew checks both and tells you if an app won't run on your Mac.
 </details>

@@ -14,6 +14,9 @@ cask "cue" do
     strategy :github_releases
   end
 
+  # Foyer took its place in studio nine. Cue still works for everyone who has it; it gets no new versions.
+  deprecate! date: "2026-12-24", because: :discontinued
+
   depends_on macos: :sonoma
 
   app "Cue.app"
