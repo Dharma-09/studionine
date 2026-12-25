@@ -1,6 +1,6 @@
 cask "foyer" do
-  version "0.1.0"
-  sha256 "c329dbf91c9ad749dbce8ad62df19271e70a289bd9ef009bb3b3af9958620ea1"
+  version "0.1.1"
+  sha256 "a559172a90505dce6a9f7bda292d55f3ece0069f3b66e5c4618b5428039373ad"
 
   url "https://github.com/Dharma-09/studionine/releases/download/foyer-v#{version}/Foyer-#{version}.dmg"
   name "Foyer"
