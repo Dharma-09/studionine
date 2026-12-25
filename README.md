@@ -136,7 +136,7 @@ Files sort themselves as they land, plain words find any of them, and one click 
 | <img src="assets/glint.svg" width="40"> | **Glint** | Every capture mode one shortcut away: area, window, scrolling, timer, text and video. | `brew install --cask glint` |
 | <img src="assets/plume.svg" width="40"> | **Plume** | Your calendar, notes and tasks in one calm app, with Plume AI that sets up meetings and puts Join in your menu bar. | `brew install --cask plume` |
 | <img src="assets/cooper.svg" width="40"> | **Cooper** | A glass dock that replaces the Mac's own: groups that open as stacks, magnification, and every setting you want. | `brew install --cask cooper` |
-| <img src="assets/foyer.svg" width="40"> | **Foyer** | Sorts your Downloads folder as files land, finds any file from plain words, and clears what you no longer need. Undo anything. | `brew install --cask foyer` |
+| <img src="assets/foyer.svg" width="40"> | **Foyer** | Finds any file, app or setting with one shortcut, sorts your Downloads folder as files land, and clears what you no longer need. | `brew install --cask foyer` |
 
 More are on the way.
 
