@@ -1,6 +1,6 @@
 cask "twodots" do
-  version "0.7.3"
-  sha256 "13b2635ebda62afb704553414a5aaf8f4ee3553928b83e8d5c432a0dbe2158d2"
+  version "0.7.4"
+  sha256 "75b48ce6a2034dfda9d1bf7ebdbbe37aeb95314b419cf575892ce29806a6b223"
 
   url "https://github.com/Dharma-09/studionine/releases/download/twodots-v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
