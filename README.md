@@ -233,7 +233,7 @@ xattr -dr com.apple.quarantine "/Applications/Hush.app"   # use the app's name
 <summary><b>Will my Mac run it?</b></summary>
 
 - **macOS 13 Ventura or later.** Hush, Cooper and Foyer need macOS 14 Sonoma or later, and Fader needs macOS 14.2.
-- **Apple silicon** for Panes, Magic Cursor, Hush, Cubby and Glint. The launcher, TwoDots, Plume, Cooper and Foyer also run on Intel Macs.
+- **Apple silicon** (M1 or later) for every app and the launcher. Intel Macs are not supported.
 
 Homebrew checks both and tells you if an app won't run on your Mac.
 </details>
