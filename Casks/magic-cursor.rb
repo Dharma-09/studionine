@@ -28,7 +28,8 @@ cask "magic-cursor" do
   ]
 
   caveats <<~EOS
-    Magic Cursor is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
+    Magic Cursor is free for 7 days, then US$2.99 once (or part of studio nine:
+    US$9.99 until 7 January 2027, then US$19.99).
     It needs Accessibility access: System Settings > Privacy & Security > Accessibility.
   EOS
 end

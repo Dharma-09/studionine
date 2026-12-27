@@ -28,7 +28,8 @@ cask "plume" do
   ]
 
   caveats <<~EOS
-    Plume is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
+    Plume is free for 7 days, then US$2.99 once (or part of studio nine:
+    US$9.99 until 7 January 2027, then US$19.99).
     It lives in the menu bar. Click the calendar icon to see your week.
     macOS asks for Calendars access the first time you open it.
   EOS

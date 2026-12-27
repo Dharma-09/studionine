@@ -28,6 +28,7 @@ cask "studionine" do
 
   caveats <<~EOS
     The launcher is free. Every app is free for 7 days, then one licence key
-    unlocks them: US$9.99 for all apps, or US$2.99 for one.
+    unlocks them: US$9.99 for all apps until 7 January 2027 (then
+    US$19.99), or US$2.99 for one.
   EOS
 end
