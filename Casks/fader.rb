@@ -1,6 +1,6 @@
 cask "fader" do
-  version "0.3.0"
-  sha256 "a3443ca18c26b5ced86c4b2330511bf287ec864a702e0efd0d80b2c71f5465e0"
+  version "0.3.1"
+  sha256 "dc8665c2cd6a7979580c5c803fd36e5627421c7a700554743836566c21793074"
 
   url "https://github.com/Dharma-09/studionine/releases/download/fader-v#{version}/Fader-#{version}.dmg"
   name "Fader"
