@@ -28,6 +28,7 @@ cask "cubby" do
   ]
 
   caveats <<~EOS
-    Cubby is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
+    Cubby is free for 7 days, then US$2.99 once (or part of studio nine:
+    US$9.99 until 7 January 2027, then US$19.99).
   EOS
 end

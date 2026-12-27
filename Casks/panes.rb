@@ -28,7 +28,8 @@ cask "panes" do
   ]
 
   caveats <<~EOS
-    Panes is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
+    Panes is free for 7 days, then US$2.99 once (or part of studio nine:
+    US$9.99 until 7 January 2027, then US$19.99).
     It needs Accessibility access: System Settings > Privacy & Security > Accessibility.
   EOS
 end

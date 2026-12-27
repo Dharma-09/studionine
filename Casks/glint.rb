@@ -28,7 +28,8 @@ cask "glint" do
   ]
 
   caveats <<~EOS
-    Glint is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
+    Glint is free for 7 days, then US$2.99 once (or part of studio nine:
+    US$9.99 until 7 January 2027, then US$19.99).
     It lives in the menu bar. Press ⌘⇧2 for the capture bar.
     macOS asks for Screen Recording permission the first time you capture.
   EOS

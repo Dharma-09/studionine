@@ -29,7 +29,8 @@ cask "twodots" do
   ]
 
   caveats <<~EOS
-    TwoDots is free for 7 days, then US$2.99 once (or part of studio nine, US$9.99).
+    TwoDots is free for 7 days, then US$2.99 once (or part of studio nine:
+    US$9.99 until 7 January 2027, then US$19.99).
     It lives in the notch at the top of the screen and has no Dock icon.
   EOS
 end

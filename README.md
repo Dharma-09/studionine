@@ -6,14 +6,14 @@
 
 <p align="center">
   <b>Small, focused Mac apps that each do one thing well.</b><br>
-  Every app is free for 7 days. Then one licence key unlocks them all for <b>$9.99, once</b>. No subscription.
+  Every app is free for 7 days. Then one licence key unlocks them all for <b>$9.99, once</b>, until 7 January 2027 (then $19.99). No subscription.
 </p>
 
 <p align="center">
   <a href="https://getstudionine.com"><img alt="Website" src="https://img.shields.io/badge/getstudionine.com-website-111?style=for-the-badge"></a>
   <a href="#-install-in-30-seconds"><img alt="Homebrew" src="https://img.shields.io/badge/brew-install-FBB040?style=for-the-badge&logo=homebrew&logoColor=white"></a>
   <a href="#-faq"><img alt="macOS 13+" src="https://img.shields.io/badge/macOS-13%2B-000?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="#-pricing"><img alt="$9.99 for all apps" src="https://img.shields.io/badge/all%20apps-%249.99%20once-2ea44f?style=for-the-badge"></a>
+  <a href="#-pricing"><img alt="$9.99 for all apps until 7 January 2027" src="https://img.shields.io/badge/all%20apps-%249.99%20until%20Jan%207-2ea44f?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -212,7 +212,7 @@ Click any app to open its screenshot.
 | | Price | What you get |
 |---|:-:|---|
 | **Try** | Free | Every app works fully for its first 7 days. |
-| **All apps** | **$9.99 once** | One licence key unlocks every app, now and later. |
+| **All apps** | **$9.99 once** until 7 January 2027, then $19.99 | One licence key unlocks every app, now and later. |
 | **One app** | $2.99 once | A key for that app alone. |
 
 Pay on the [website](https://getstudionine.com/buy.html) or from the launcher's checkout. A key works on one Mac at a time: using it on another Mac moves it there.
