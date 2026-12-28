@@ -15,7 +15,6 @@ cask "plume" do
   end
 
   depends_on arch: :arm64
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Plume.app"
