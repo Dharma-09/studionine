@@ -14,6 +14,7 @@ cask "twodots" do
     strategy :github_releases
   end
 
+  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "TwoDots.app"

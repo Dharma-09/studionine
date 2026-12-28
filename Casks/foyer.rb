@@ -14,6 +14,7 @@ cask "foyer" do
     strategy :github_releases
   end
 
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Foyer.app"
