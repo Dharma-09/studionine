@@ -1,6 +1,6 @@
 cask "glint" do
-  version "0.7.4"
-  sha256 "ddde15cef77abdeafae2913bbaa5e9d533f3a6d15d533e6da0442cd249b0d9b7"
+  version "0.7.5"
+  sha256 "df81e3975288579627eb10bb43065444531b6fd783f15cac205d5465f49be347"
 
   url "https://github.com/Dharma-09/studionine/releases/download/glint-v#{version}/Glint-#{version}.dmg"
   name "Glint"
