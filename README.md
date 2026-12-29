@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="#-see-it-in-action">Demos</a> ·
   <a href="#-install-in-30-seconds">Install</a> ·
   <a href="#-which-app-do-i-need">Which app?</a> ·
   <a href="#-the-apps">The apps</a> ·
@@ -31,6 +32,38 @@
 </p>
 
 ---
+
+## 🎬 See it in action
+
+<p align="center">
+  <a href="https://getstudionine.com/twodots-video"><img src="https://getstudionine.com/assets/video/twodots-demo.jpg" alt="Watch the TwoDots demo video: music, shortcuts and a pet in the MacBook notch" width="820"></a><br>
+  ▶️ <b><a href="https://getstudionine.com/twodots-video">Watch TwoDots turn the notch into something useful</a></b> · 1:40
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://getstudionine.com/plume-video"><img src="https://getstudionine.com/assets/video/plume-film.jpg" alt="Watch the Plume demo video" width="400"></a><br>
+      ▶️ <b><a href="https://getstudionine.com/plume-video">Plume</a></b> · 0:55<br>Calendar, notes and tasks in one calm app.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://getstudionine.com/cubby-video"><img src="https://getstudionine.com/assets/video/cubby-tour.jpg" alt="Watch the Cubby demo video" width="400"></a><br>
+      ▶️ <b><a href="https://getstudionine.com/cubby-video">Cubby</a></b> · 1:32<br>See what fills your disk and clear it safely.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://getstudionine.com/echolock-video"><img src="https://getstudionine.com/assets/video/echolock-demo.jpg" alt="Watch the Echolock demo video" width="400"></a><br>
+      ▶️ <b><a href="https://getstudionine.com/echolock-video">Echolock</a></b> · 0:28<br>Free. Locks your Mac when you walk away.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://getstudionine.com/contour-video"><img src="https://getstudionine.com/assets/video/contour-demo.jpg" alt="Watch the Contour demo video" width="400"></a><br>
+      ▶️ <b><a href="https://getstudionine.com/contour-video">Contour</a></b> · 0:29<br>Free. Trackpad edges as volume and brightness.
+    </td>
+  </tr>
+</table>
+
+Also: ▶️ [Fader](https://getstudionine.com/fader-video) (0:15), a volume knob for every app. The videos have no sound. [See them all](https://getstudionine.com/videos).
 
 ## ⚡ Install in 30 seconds
 
