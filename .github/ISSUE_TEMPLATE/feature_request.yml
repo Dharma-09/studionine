@@ -1,0 +1,39 @@
+name: Idea or request
+description: Suggest an improvement or a new app
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - studio nine (the launcher)
+        - TwoDots
+        - Panes
+        - Magic Cursor
+        - Hush
+        - Cubby
+        - Glint
+        - Plume
+        - Cooper
+        - Foyer
+        - Contour
+        - Echolock
+        - Fader
+        - A new app
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem comes first; it helps us find the best fix.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe it however you like.
+    validations:
+      required: false
