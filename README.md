@@ -26,6 +26,10 @@
   <a href="#-faq">FAQ</a>
 </p>
 
+<p align="center">
+  💡 <b><a href="https://github.com/Dharma-09/studionine/discussions/2">Tell us what to improve or add next</a></b> · ⭐ Like the apps? Star this repo to help others find them.
+</p>
+
 ---
 
 ## ⚡ Install in 30 seconds
