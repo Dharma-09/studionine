@@ -259,6 +259,13 @@ brew uninstall --cask --zap hush    # also remove its settings and caches
 ```
 </details>
 
+## 📄 Licence
+
+The [MIT licence](LICENSE) in this repository covers only the casks in `Casks/`, the scripts in `scripts/` and the workflows in `.github/workflows/`.
+
+**The studio nine launcher and paid apps are not open source.** The MIT licence does not cover them, including the installers on this repository's Releases page. It also does not cover the studio nine and app names, logos, icons, screenshots or anything else in `assets/`. All rights to those are reserved.
+
+Contour, Echolock and Fader are open source under the licences in their own repositories.
 
 ---
 
