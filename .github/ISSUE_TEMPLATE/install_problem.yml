@@ -1,0 +1,54 @@
+name: Install or update problem
+description: Homebrew or the launcher can't install, update or open an app
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out licence keys and personal details.
+  - type: markdown
+    attributes:
+      value: If macOS says it can't open the app, the [FAQ](https://github.com/Dharma-09/studionine#-faq) has the fix.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - studio nine (the launcher)
+        - TwoDots
+        - Panes
+        - Magic Cursor
+        - Hush
+        - Cubby
+        - Glint
+        - Plume
+        - Cooper
+        - Foyer
+        - Contour
+        - Echolock
+        - Fader
+    validations:
+      required: true
+  - type: dropdown
+    id: method
+    attributes:
+      label: How were you installing or updating it?
+      options:
+        - Homebrew
+        - The studio nine launcher
+        - A downloaded .dmg
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: "macOS 15.2, MacBook Air M2"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What happened?
+      description: The command you ran and the full message, or what the launcher showed.
+    validations:
+      required: true

@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in an app doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out licence keys and personal details.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - studio nine (the launcher)
+        - TwoDots
+        - Panes
+        - Magic Cursor
+        - Hush
+        - Cubby
+        - Glint
+        - Plume
+        - Cooper
+        - Foyer
+        - Contour
+        - Echolock
+        - Fader
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.5.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: "macOS 15.2, MacBook Air M2"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest way to make it happen again.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag images in here.
+    validations:
+      required: false
