@@ -59,6 +59,12 @@ It needs Python 3 and the [`gh` CLI](https://cli.github.com), signed in.
 python3 scripts/bump_casks.py --dry-run
 ```
 
+## Licence
+
+Changes you contribute to the casks, scripts and workflows are shared under the
+[MIT licence](LICENSE). The apps and artwork are not covered by it: see the
+[README](README.md#-licence).
+
 ## Conduct
 
 Everyone taking part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md).
