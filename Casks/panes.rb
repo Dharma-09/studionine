@@ -1,6 +1,6 @@
 cask "panes" do
-  version "0.5.4"
-  sha256 "13113017c2b22c4b35d357a9168db70be6cd94f8bd0ecec8067f33ccebf1810e"
+  version "0.6.0"
+  sha256 "7d994b0766ef4ccbc16055cae8680fd76e7affd8d29a39c51b1aef9bc6fa8529"
 
   url "https://github.com/Dharma-09/studionine/releases/download/panes-v#{version}/Panes-#{version}.dmg"
   name "Panes"
