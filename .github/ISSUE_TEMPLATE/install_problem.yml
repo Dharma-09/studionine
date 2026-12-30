@@ -7,7 +7,7 @@ body:
       value: Issues are public. Please leave out licence keys and personal details.
   - type: markdown
     attributes:
-      value: If macOS says it can't open the app, the [FAQ](https://github.com/Dharma-09/studionine#-faq) has the fix.
+      value: If macOS says it can't open the app, the [FAQ](https://github.com/getstudionine/studionine#-faq) has the fix.
   - type: dropdown
     id: app
     attributes:

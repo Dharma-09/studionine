@@ -4,5 +4,5 @@ contact_links:
     url: https://getstudionine.com
     about: Email hello@getstudionine.com. Please never post a licence key in an issue.
   - name: Security problem
-    url: https://github.com/Dharma-09/studionine/blob/main/SECURITY.md
+    url: https://github.com/getstudionine/studionine/blob/main/SECURITY.md
     about: Report it privately by email, not in a public issue.

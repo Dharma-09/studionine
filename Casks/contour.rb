@@ -2,14 +2,14 @@ cask "contour" do
   version "0.3.2"
   sha256 "e3bdbb3d1b28d9e85e6a29662bd389af041a6968045352b91de4a7090c6f84d6"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/contour-v#{version}/Contour-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/contour-v#{version}/Contour-#{version}.dmg"
   name "Contour"
   desc "Trackpad edges and corners as controls, with different edges per app"
   homepage "https://getstudionine.com/app.html?id=contour"
 
   # Each version's installer is a release of this tap, tagged contour-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^contour-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

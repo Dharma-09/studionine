@@ -2,14 +2,14 @@ cask "plume" do
   version "0.10.2"
   sha256 "4322a41b65004d3f7d2fb893c261dbb224dd90005dcd3d1e4442499e905f1f38"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/plume-v#{version}/Plume-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/plume-v#{version}/Plume-#{version}.dmg"
   name "Plume"
   desc "Menu bar calendar: type events in plain words, week view and a morning briefing"
   homepage "https://getstudionine.com/app.html?id=plume"
 
   # Each version's installer is a release of this tap, tagged plume-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^plume-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

@@ -2,14 +2,14 @@ cask "glint" do
   version "0.8.0"
   sha256 "5f0bea284dd7902469fde663b5f29bf55ee7adb839d8d1f7f3985de2defcd084"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/glint-v#{version}/Glint-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/glint-v#{version}/Glint-#{version}.dmg"
   name "Glint"
   desc "Screen capture: areas, windows, scrolling pages, timer, OCR and recording"
   homepage "https://getstudionine.com/app.html?id=glint"
 
   # Each version's installer is a release of this tap, tagged glint-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^glint-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

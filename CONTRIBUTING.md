@@ -7,13 +7,13 @@ welcome in the issues.
 
 ## Report a bug or suggest something
 
-[Open an issue](https://github.com/Dharma-09/studionine/issues/new/choose) and
+[Open an issue](https://github.com/getstudionine/studionine/issues/new/choose) and
 pick the form that fits. Please search the open issues first.
 
 - **Contour, Echolock and Fader** are open source and have their own
-  repositories: [contour](https://github.com/Dharma-09/contour),
-  [echolock](https://github.com/Dharma-09/echolock) and
-  [fader](https://github.com/Dharma-09/fader).
+  repositories: [contour](https://github.com/getstudionine/contour),
+  [echolock](https://github.com/getstudionine/echolock) and
+  [fader](https://github.com/getstudionine/fader).
 - **Payments and licence keys:** email hello@getstudionine.com. Never post a
   licence key in an issue.
 - **Security problems:** follow the [security policy](SECURITY.md) instead of
@@ -46,8 +46,8 @@ To try the install, tap your local copy (commit your change first). If you
 already have the studio nine tap, untap it before you start.
 
 ```sh
-brew tap dharma-09/studionine "$(pwd)"
-brew install --cask dharma-09/studionine/hush
+brew tap getstudionine/studionine "$(pwd)"
+brew install --cask getstudionine/studionine/hush
 brew uninstall --cask hush
 ```
 

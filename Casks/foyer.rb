@@ -2,14 +2,14 @@ cask "foyer" do
   version "0.4.0"
   sha256 "db5cdde8287e2830195e8cac91d838996b5d6f999f4298d05d3373bbaaaeb9e6"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/foyer-v#{version}/Foyer-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/foyer-v#{version}/Foyer-#{version}.dmg"
   name "Foyer"
   desc "Sorts, finds and clears the files in your Downloads folder"
   homepage "https://getstudionine.com/foyer"
 
   # Each version's installer is a release of this tap, tagged foyer-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^foyer-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

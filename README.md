@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  💡 <b><a href="https://github.com/Dharma-09/studionine/discussions/2">Tell us what to improve or add next</a></b> · ⭐ Like the apps? Star this repo to help others find them.
+  💡 <b><a href="https://github.com/getstudionine/studionine/discussions/2">Tell us what to improve or add next</a></b> · ⭐ Like the apps? Star this repo to help others find them.
 </p>
 
 ---
@@ -68,8 +68,8 @@ Also: ▶️ [Fader](https://getstudionine.com/fader-video) (0:15), a volume kno
 ## ⚡ Install in 30 seconds
 
 ```sh
-brew tap dharma-09/studionine https://github.com/Dharma-09/studionine
-brew trust dharma-09/studionine     # newer Homebrew asks you to trust a tap once
+brew tap getstudionine/studionine https://github.com/getstudionine/studionine
+brew trust getstudionine/studionine     # newer Homebrew asks you to trust a tap once
 brew install --cask studionine      # the launcher: installs, updates and unlocks every app
 ```
 
@@ -194,9 +194,9 @@ Three small apps from studio nine, free for everyone and MIT licensed.
 
 | App | What it does | Install |
 |---|---|---|
-| **[Contour](https://github.com/Dharma-09/contour)** | Slide along the trackpad's edges for volume, brightness and keyboard light, double-tap corners, and give each app its own edges. | `brew install --cask contour` |
-| **[Echolock](https://github.com/Dharma-09/echolock)** | Locks your Mac when you walk away, by listening to the echo of a tone too high to hear. No camera, no Bluetooth. | `brew install --cask echolock` |
-| **[Fader](https://github.com/Dharma-09/fader)** | A volume knob for every app: volume 0–200%, mute and EQ per app, output switching, and Music and Spotify controls. Needs macOS 14.2. | `brew install --cask fader` |
+| **[Contour](https://github.com/getstudionine/contour)** | Slide along the trackpad's edges for volume, brightness and keyboard light, double-tap corners, and give each app its own edges. | `brew install --cask contour` |
+| **[Echolock](https://github.com/getstudionine/echolock)** | Locks your Mac when you walk away, by listening to the echo of a tone too high to hear. No camera, no Bluetooth. | `brew install --cask echolock` |
+| **[Fader](https://github.com/getstudionine/fader)** | A volume knob for every app: volume 0–200%, mute and EQ per app, output switching, and Music and Spotify controls. Needs macOS 14.2. | `brew install --cask fader` |
 
 ## 🖼️ Screenshots
 

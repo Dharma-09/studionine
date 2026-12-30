@@ -2,14 +2,14 @@ cask "magic-cursor" do
   version "0.6.0"
   sha256 "08d320464dc7fb8cc59782050cb15a40b0b807fa8025787bbc0f0960c0899dad"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/magic-cursor-v#{version}/MagicCursor-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/magic-cursor-v#{version}/MagicCursor-#{version}.dmg"
   name "Magic Cursor"
   desc "Select any text and a small bar appears with actions that fit it"
   homepage "https://getstudionine.com/app.html?id=quickact"
 
   # Each version's installer is a release of this tap, tagged magic-cursor-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^magic-cursor-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

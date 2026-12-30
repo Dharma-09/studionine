@@ -2,14 +2,14 @@ cask "cooper" do
   version "0.7.0"
   sha256 "51c454822db353d3d0965b50220db9efde704e173c7afe22b0c91426afce3d1f"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/cooper-v#{version}/Cooper-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/cooper-v#{version}/Cooper-#{version}.dmg"
   name "Cooper"
   desc "Glass dock replacement with groups, stacks and magnification"
   homepage "https://getstudionine.com/app.html?id=cooper"
 
   # Each version's installer is a release of this tap, tagged cooper-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^cooper-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end

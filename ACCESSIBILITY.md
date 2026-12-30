@@ -18,7 +18,7 @@ version: see the [FAQ](README.md#-faq).
 
 ## Report a barrier
 
-[Open an issue](https://github.com/Dharma-09/studionine/issues/new/choose), or
+[Open an issue](https://github.com/getstudionine/studionine/issues/new/choose), or
 email hello@getstudionine.com if you'd rather not post publicly. It helps to say:
 
 - which app and version, and your macOS version

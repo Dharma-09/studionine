@@ -2,14 +2,14 @@ cask "panes" do
   version "0.6.0"
   sha256 "7d994b0766ef4ccbc16055cae8680fd76e7affd8d29a39c51b1aef9bc6fa8529"
 
-  url "https://github.com/Dharma-09/studionine/releases/download/panes-v#{version}/Panes-#{version}.dmg"
+  url "https://github.com/getstudionine/studionine/releases/download/panes-v#{version}/Panes-#{version}.dmg"
   name "Panes"
   desc "Snap, tile and arrange windows by dragging, with shortcuts or from templates"
   homepage "https://getstudionine.com/app.html?id=panes"
 
   # Each version's installer is a release of this tap, tagged panes-v<version>.
   livecheck do
-    url "https://github.com/Dharma-09/studionine"
+    url "https://github.com/getstudionine/studionine"
     regex(/^panes-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end
