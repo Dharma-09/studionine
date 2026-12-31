@@ -1,6 +1,6 @@
 cask "cooper" do
-  version "0.8.0"
-  sha256 "4e8504e279e44e2aaaf923a539468afe2afbdc38da13417f13463b0a5eb68d1d"
+  version "0.8.1"
+  sha256 "8dd3a6bd3e7909759f9e2b2b3acfde1be42659c9dcefe86b9508939a6e10b3d1"
 
   url "https://github.com/getstudionine/studionine/releases/download/cooper-v#{version}/Cooper-#{version}.dmg"
   name "Cooper"
